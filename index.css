@@ -1,0 +1,399 @@
+:root{
+    --corprimária: #24469C;
+    --corsecundária: #FFD737;
+    --branco: #FAF6F6;
+    --preto: #373435;
+    --cinza: #EEEEEE;
+}
+
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    text-decoration: none;
+}
+
+body {
+font-family: 'Manrope', sans-serif;
+}
+
+h1,h2{
+    font-family: 'Plus Jakarta Sans' , sans-serif;
+}
+
+section{
+    padding: 8rem 4rem;
+}
+
+header{
+    position:fixed;
+    top: 0; left: 0; right: 0;
+    background: #FAF6F6;
+    padding: 10px 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.navbar a{
+    padding: 15px;
+    color: #373435;
+    font-size: 16px;
+    font-weight: 400;
+    transition: opacity 0.3s ease-in-out;
+}
+
+
+header .botao-contato{
+    background: #FFD737;
+    padding: 15px;
+    border-radius: 200px;
+    color:#24469C;
+    cursor: pointer;
+    font-weight: 500;
+    transition: opacity 0.3s ease-in-out;
+}
+
+header .botao-contato:hover, header .navbar a:hover{
+    opacity: 60%
+}
+
+img {
+    height: 60px;
+}
+
+/*NAV SANDUICHE*/
+
+.links-container{
+    height:1000%;
+    width: 100%;
+    display: none;
+    flex-direction: row;
+    align-items: center;
+}
+
+.links-container a{
+    color: #FAF6F6
+}
+
+.links-container .botao-contato{
+    color: #24469C;
+}
+
+.links-container svg{
+    fill: var(--branco);
+}
+
+nav svg{
+    fill: var(--preto);
+}
+
+#sidebar-ativo {
+    display: none;
+}
+
+.abrir-sidebar, .fechar-sidebar {
+  display: none;
+}
+
+@media (max-width: 1200px) {
+  .links-container {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 3;
+    width: 250px;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.60);
+    backdrop-filter: blur(10px);
+    display: flex;
+    transform: translateX(100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.4s ease, opacity 0.3s ease;
+  }
+
+  .links-container a, button {
+    box-sizing: border-box;
+    padding:25px 30px;
+    justify-content: center;
+    height: auto;
+    width: auto;
+  }
+
+  .abrir-sidebar, .fechar-sidebar {
+    display: block;
+    padding: 10px 20px;
+  }
+
+  .abrir-sidebar {
+    display:flex;
+    z-index: 10;
+  }
+
+  .navbar > a,
+  .navbar > button {
+    display: none;
+  }
+    #sidebar-ativo:checked ~ .links-container {
+    display: flex;
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+    }
+
+    #sidebar-ativo:checked ~ #overlay {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    }
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(fotos-eemertol/INICIO.webp) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .conteúdo{
+    padding: 0px 220px;
+    justify-content: center;
+    text-align: center;
+}
+
+.home .conteúdo h1{
+    font-size: 5rem;
+    color: #FAF6F6;
+    font-weight: 700;
+    padding-bottom: 40px;
+}
+
+.home .conteúdo span{
+    color:#FFD737;
+}
+
+.home .conteúdo h3{
+    color: #FAF6F6;
+    font-size: 24px;
+    font-weight: 400;
+    padding-bottom: 5rem;
+}
+
+.home .conteúdo .botoes-home {
+    font-size: 20px;
+    color:#FAF6F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+    
+
+.home .conteúdo a:hover{
+    opacity: 60%;
+}
+
+.home .conteúdo .botao-programas{
+    color: #FAF6F6;
+    font-weight: 600;
+    background: #24469C;
+    padding: 20px;
+    border-radius: 200px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.home .conteúdo .botao-conversa{
+    font-weight: 400;
+    background: transparent;
+    color: #FAF6F6;
+    border: 1px groove;
+    padding: 20px;
+    border-radius: 200px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+@media (max-width:1240px) {
+    .home{
+        background: url(fotos-eemertol/INICIO.jpg) no-repeat;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        height: 100vh;
+
+    }
+
+    .home .conteúdo{
+        padding: 0px;;
+    }  
+
+    .home .conteúdo h1{
+        font-size: 60px;
+    }    
+
+    .home .conteúdo h3{
+        font-size: 20px;
+    }
+
+    .home .conteúdo a{
+        font-size: 18px;
+    }
+}
+
+@media (max-width:700px) {
+    .home{
+        padding: 0px;
+        background: url(fotos-eemertol/INICIO.jpg) no-repeat;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        height: 100vh;
+        width: 100%;
+
+    }
+
+      .home .conteúdo{
+        padding: 4rem;
+    } 
+
+    .home .conteúdo h1{
+        font-size: 40px;
+    }    
+
+    .home .conteúdo h3{
+        font-size: 16px;
+    }
+
+    .home .conteúdo a{
+        font-size: 16px;
+    }
+
+    .home .conteúdo .botoes-home {
+    font-size: 20px;
+    color:#FAF6F6;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+}
+
+.o-que-nos-move{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #FAF6F6;
+}
+
+.o-que-nos-move-header{
+    padding: 0px 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.o-que-nos-move-header p{
+    padding: 30px 0px;
+    font-size: 24px;
+    color: #373435;
+    font-weight: 400;
+}
+
+.o-que-nos-move-header h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: #24469C;
+    padding-bottom: 30px;
+}
+
+.o-que-nos-move-header .linha{
+    height: 2px;
+    width: 200px;
+    background: #24469C;
+}
+
+.o-que-nos-move-cards{
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card{
+    padding: 30px;
+    border: 2px solid #EEEEEE;
+    border-radius: 30px;
+    width: auto;
+}
+
+.card h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: #373435;
+    padding: 30px 0px;
+}
+
+.card p{
+    font-size: 20px;
+    color: #373435;
+    font-weight: 400;
+}
+
+.card svg{
+    background-color: #24469C;
+    border-radius: 20px;
+    padding: 20px;
+    height: 120px;
+    width: 120px;
+}
+
+.card .lampada{
+    transform: rotate(180deg)
+}
+
+@media (max-width:1200px) {
+    .o-que-nos-move-cards{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+}
+
+@media (max-width:700px) {
+    .o-que-nos-move-header h1{
+        font-size: 40px
+    }
+
+    .o-que-nos-move-header p{
+        font-size: 18px;
+    }
+
+    .card{
+        max-width: 400px;
+    }
+
+    .card h3{
+        font-size: 20px;
+    }
+
+    .card p{
+        font-size: 18px;
+    }
+
+    .card svg{
+        height: 100px;
+        width: 100px;
+    }
+}
