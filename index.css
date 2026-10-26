@@ -34,6 +34,7 @@ header{
     align-items: center;
     justify-content: space-between;
     z-index: 1000;
+    width: 100vw;
 }
 
 .navbar a{
@@ -396,4 +397,82 @@ nav svg{
         height: 100px;
         width: 100px;
     }
+}
+
+.resultados{
+    background-color: #24469C;
+}
+
+.contagem{
+    padding: 0px 100px;
+}
+
+.contador{
+    padding:30px;
+    color: #FFD737;
+    text-align: center;
+    position: relative;
+}
+
+.contador h1{
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contador h3{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.contagem > div{
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.resultados-descrição{
+    text-align: center;
+    color: #FAF6F6;
+}
+
+.resultados-descrição h3{
+    font-size: 20px;
+    font-weight: 400;
+    padding-top: 50px;
+}
+
+.resultados-descrição a{
+    color: #FAF6F6;
+    font-size: 20px;
+    font-weight: 700;
+    padding-top: 30px;
+    transition: opacity 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.resultados-descrição a:hover{
+    opacity: 60%;
+}
+
+@media (max-width:1200px) {
+    .contagem > div{
+        grid-template-columns: 1fr;
+        row-gap: 20px;
+    }
+}
+
+@media (max-width:700px) {
+    .contador h1{
+        font-size: 40px;
+    }
+
+    .contador h3, .resultados-descrição h3, .resultados-descrição a{
+        font-size: 18px;
+    }
+    
 }
