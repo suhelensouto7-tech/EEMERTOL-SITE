@@ -318,7 +318,7 @@ nav svg{
     padding-bottom: 30px;
 }
 
-.o-que-nos-move-header .linha{
+.linha{
     height: 2px;
     width: 200px;
     background: #24469C;
@@ -373,6 +373,10 @@ nav svg{
 }
 
 @media (max-width:700px) {
+
+    .o-que-nos-move-header{
+        padding: 30px;
+    }
     .o-que-nos-move-header h1{
         font-size: 40px
     }
@@ -408,7 +412,7 @@ nav svg{
 }
 
 .contador{
-    padding:30px;
+    padding:0px 30px;
     color: #FFD737;
     text-align: center;
     position: relative;
@@ -463,6 +467,8 @@ nav svg{
     .contagem > div{
         grid-template-columns: 1fr;
         row-gap: 20px;
+        align-items: center;
+        justify-content: center;
     }
 }
 
@@ -475,4 +481,314 @@ nav svg{
         font-size: 18px;
     }
     
+}
+
+.atuação{
+    background: #FAF6F6;
+}
+
+.atuação-header{
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: center;
+    padding: 0px 100px;
+}
+
+.atuação-topo h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: #24469C;
+}
+.atuação-topo p{
+    font-size: 24px;
+    color: #373435;
+    font-weight: 400;
+    max-width: 900px;
+}
+
+.atuação-header a{
+    font-size: 20px;
+    font-weight: 400;
+    background: transparent;
+    color:#373435;
+    border: 2px groove;
+    padding: 20px;
+    border-radius: 100px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.atuação-header a:hover{
+    opacity: 60%;
+}
+
+.atuação-topo .linha {
+    display: block;
+    width: 500px;
+    height: 2px;
+    background-color: #24469C;
+    margin: 30px 0px;
+}
+
+.atuação-cards{
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+    padding: 80px 4vw 0px 4vw;
+}
+
+.atuação-card{
+    background-color: #EEEEEE;
+    padding: 30px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: center;
+}
+
+.atuação-card img{
+    min-height: 350px;
+    min-width: 550px;
+    border-radius: 48px;
+    object-fit: cover;
+}
+
+.atuação-card-texto h3{
+    font-size: 32px;
+    font-weight: 700;
+    color: #373435;
+}
+
+.atuação-card-texto p{
+    font-size: 20px;
+    color: #373435;
+    padding: 40px 0px;
+}
+
+.atuação-card-texto a{
+    font-size: 20px;
+    font-weight: 400;
+    background: transparent;
+    color:#373435;
+    border: 2px groove;
+    padding: 10px 20px;
+    border-radius: 200px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.atuação-card-texto a:hover{
+    opacity: 60%;
+}
+
+@media (max-width: 1400px) {
+
+    .atuação-header{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .atuação-header, .atuação-card{
+        flex-direction: column;
+    }
+
+    .atuação-card img{
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+        object-position: center 40%;
+    }
+
+    .atuação-topo .linha{
+        margin: 30px auto;
+    }
+    
+}
+
+@media (max-width: 740px) {
+    .atuação-header {
+        padding: 0px 20px;
+    }
+
+    .atuação-topo h1 {
+        font-size: 32px;
+    }
+
+    .atuação-topo p {
+        font-size: 16px;
+    }
+
+    .atuação-topo .linha {
+        width: 100%;
+        max-width: 300px; 
+        margin: 20px auto;
+    }
+
+    .atuação-header a {
+        display: inline-block;
+        font-size: 16px;
+        padding: 12px 24px; 
+        border-radius: 50px; 
+        text-align: center;
+        max-width: 280px; 
+        width: fit-content;
+    }
+
+    .atuação-cards {
+        padding: 40px 10px 0px 10px;
+    }
+
+    .atuação-card {
+        padding: 20px;
+        gap: 20px;
+        width: fit-content;
+    }
+
+    .atuação-card img {
+        min-height: unset;
+        min-width: unset;
+        width: 100%;  
+        height: 200px;
+    }
+
+    .atuação-card-texto h3 {
+        font-size: 22px;
+    }
+
+    .atuação-card-texto p {
+        font-size: 15px;
+        padding: 20px 0px;
+    }
+
+    .atuação-card-texto a {
+        display: inline-block;
+        font-size: 15px;
+        padding: 10px 20px;
+    }
+}
+
+.programas {
+  position: relative;
+  isolation: isolate;
+  background-color: #FAF6F6;
+}
+
+.programas::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(fundos-padrões/fundo\ padrão\ azul.png); 
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  opacity: 0.2;
+  z-index: -1; 
+}
+
+.programas-header{
+    padding: 0px 100px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.programas-header h1{
+    color: #24469C;
+    font-size: 60px;
+    padding-bottom: 30px;
+    font-weight: 700;
+}
+
+.programas-header p{
+    font-weight: 400;
+    color: #373435;
+    font-size: 24px;
+    padding: 30px 0px;
+}
+
+.programas-cards{
+    padding: 50px 120px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 20px;
+}
+
+.programas-card{
+    background-color: #FAF6F6;
+    border: 2px solid #24469C;
+    padding: 30px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-svg{
+    color: #EEEEEE;
+    background-color: #24469C;
+    border-radius:100%;
+    padding: 10px;
+    height: 80px;
+    width: 80px;
+}
+
+.programas-card-texto h2{
+    color: #373435;
+    font-size: 32;
+    font-weight: 700;
+    padding: 30px 0px;
+}
+
+.programas-card-texto p{
+    color: #373435;
+    font-size: 16px;
+    font-weight: 400;
+    padding-bottom: 30px;
+}
+
+.programas-card-texto a{
+    color: #24469C;
+    font-size: 20px;
+    font-weight: 700;
+    transition: opacity 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.programas-card-texto a:hover{
+    opacity: 60%;
+}
+
+@media (max-width:1200px) {
+    .programas-cards{
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+}
+
+@media (max-width:700px){
+    .programas-header{
+        padding: 0px 20px;
+    }
+
+
+    .programas-header h1{
+        font-size: 40px;
+    }
+
+    .programas-header p{
+        font-size: 18px;
+    }
+
+    .programas-cards{
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
