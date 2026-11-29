@@ -787,7 +787,6 @@ nav svg{
         padding: 0px 20px;
     }
 
-
     .programas-header h1{
         font-size: 40px;
     }
@@ -798,5 +797,464 @@ nav svg{
 
     .programas-cards{
         grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.metodologia{
+    background-color: #24469C;
+}
+
+.metodologia-header{
+    padding: 0px 100px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.metodologia-header h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: #FFD737;
+}
+
+.metodologia-header p{
+    color: #FAF6F6;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.metodologia-header .linha {
+    display: block;
+    width: 200px;
+    height: 2px;
+    margin: 20px;
+    background-color: #FFD737;
+}
+
+.metodologia-passos {
+    width: 800px;
+    margin: 100px auto 0;
+}
+
+.metodologia-etapa {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    min-height: 180px;
+}
+
+.metodologia-numero {
+    position: relative;
+    flex: 0 0 70px;
+    width: 70px;
+    height: 70px;
+    border: 2px solid #FFD737;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.metodologia-numero span {
+    color:#FFD737;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.metodologia-etapa:not(:last-child) .metodologia-numero::after {
+    content: "";
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    width: 0;
+    height: 110px;
+    border-left: 2px dotted #FFD737;
+    transform: translateX(-50%);
+}
+
+.metodologia-conteudo {
+    padding-left: 16px;
+    padding-top: 0;
+}
+
+.metodologia-conteudo h2 {
+    color: #FAF6F6;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.metodologia-conteudo p {
+    margin: 20px 0 0;
+    color: #FAF6F6;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+@media (max-width: 1200px) {
+    .metodologia {
+        padding: 120px 50px;
+    }
+
+    .metodologia-passos {
+        width: 100%;
+        margin-top: 45px;
+    }
+}
+
+@media (max-width: 700px) {
+    .metodologia {
+        padding: 120px 0px;
+    }
+
+    .metodologia-header h1 {
+        font-size: 40px;
+    }
+
+    .metodologia-header p {
+        font-size: 18px;
+    }
+
+    .metodologia-numero {
+        flex-basis: 50px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .metodologia-etapa {
+        padding: 20px 0px;
+    }
+
+    .metodologia-passos{
+        padding: 15px 100px;
+    }
+
+    .metodologia-numero span {
+        font-size: 24px;
+    }
+
+    .metodologia-etapa:not(:last-child) .metodologia-numero::after {
+        top: 46px;
+        height: 120px;
+    }
+
+    .metodologia-conteudo h2 {
+        font-size: 24px;
+    }
+
+    .metodologia-conteudo p {
+        font-size: 16px;
+        margin-top: 16px;
+    }
+}
+
+.quem-somos{
+    background-color: #FAF6F6;
+    padding: 120px 100px;
+}
+
+.quem-somos-header h1{
+    font-size: 60px;
+    color:#24469C;
+    font-weight: 700;
+}
+
+.quem-somos-header .linha{
+    display: block;
+    width: 200px;
+    height: 2px;
+    margin: 20px 0px;
+    background-color:#24469C;
+}
+
+.quem-somos-texto p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #373435;
+}
+
+.quem-somos-conteudo{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.quem-somos-conteudo img{
+    height: auto;
+    max-width: 600px;
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+@media  (max-width: 1300px) {
+    .quem-somos-conteudo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .quem-somos-conteudo img{
+        width: 100%;
+        order: +1;
+    }
+        
+}
+
+@media (max-width: 700px) {
+    .quem-somos-header h1{
+        font-size: 40px;
+    }
+
+    .quem-somos-texto p{
+        font-size: 16px;
+    }
+
+    .quem-somos{
+        padding: 120px 50px;
+    }
+
+    .quem-somos-conteudo img{
+        object-fit: cover;
+    }
+    
+}
+
+.feedback-header h1{
+    font-size: 40px;
+    color: #373435;
+    font-weight: 700;
+    padding: 0px 100px;
+    text-align: center;
+    display: block;
+}
+
+.feedback-header .destaque{
+    display: inline;
+    color: #24469C;
+}
+
+.feedback-header .linha{
+    display: block;
+    width: 200px;
+    height: 2px;
+    background-color: #24469C;
+    margin: 50px auto;
+}
+
+.carousel-wrapper {
+  position: relative;
+  overflow: hidden;
+  margin-left: -5%;
+  margin-right: -5%;
+}
+
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  padding: 100px;
+}
+
+.track {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap;
+  width: max-content;
+  animation: scroll 160s linear infinite; 
+}
+
+.track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-50% - 10px));
+  }
+}
+
+.card-feedback {
+  max-width: 90vw;
+  width: 600px;
+  height: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 50px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.card-feedback h4 {
+  font-size: 16px;
+  text-align: center;
+  color: #24469C;
+}
+
+.card-feedback span {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.card-feedback p {
+  font-size: 16px;
+  color: #373435;
+  text-align: center;
+}
+
+.blur {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.blur.left {
+  left: 0;
+  background: linear-gradient(to right, #ffff, transparent);
+}
+
+.blur.right {
+  right: 0;
+  background: linear-gradient(to left, #ffff, transparent);
+}
+
+.botao-feedback{
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.botao-feedback a{
+    font-size: 20px;
+    font-weight: 400;
+    background: #24469C;
+    color: #FAF6F6;
+    padding: 10px 20px;
+    border-radius: 200px;
+    transition: opacity 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.botao-feedback a:hover{
+    opacity: 60%;
+}
+
+.feedback {
+  position: relative;
+  isolation: isolate;
+  background-color: #FAF6F6;
+}
+
+.feedback::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(fundos-padrões/fundo-eemertol.png); 
+  background-size:cover;
+  background-repeat: no-repeat;
+  opacity: 0.7;
+  z-index: -1;
+
+}
+
+@media (max-width: 1200px) {
+  .blur, .blur.left, .blur.right {
+    display: none;
+  }
+
+  .carousel-wrapper {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+  }
+
+  .carousel {
+    padding: 40px 0;
+  }
+
+  .card-feedback {
+    width: 85vw;
+    max-width: 550px;
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .card-feedback {
+    width: 400px;
+  }
+
+  .feedback-header h1{
+    font-size: 28px;
+    padding: 0px;
+  }
+
+  .botao-feedback a{
+    font-size: 18px;
+  }
+}
+
+.rodape{
+    background-color: #24469C;
+    padding: 120px 100px;
+}
+
+.rodape-texto h1{
+    font-size: 40px;
+    color: #FFD737;
+    text-align: center;
+}
+
+.redes span{
+    display: block;
+    width: 80vw;
+    height: 2px;
+    margin: 20px 0px;
+    background-color:#FFD737;
+    margin: 50px auto;
+}
+
+.logo-footer img{
+    width: 400px;
+    height: auto;
+}
+
+.logo-footer, .redes-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.redes-logo a{
+    height: 30px;
+    width: 30px;
+    color: #FFD737;
+    gap: 20px
+}
+
+@media (max-width:700px) {
+    .logo-footer img{
+        width:200px;
+    }
+    
+    .rodape{
+        padding: 120px 30px;
     }
 }
