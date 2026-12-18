@@ -34,15 +34,15 @@ section{
 
 header{
     position:relative;
-    top: 0; left: 0; right: 0;
     background: #FAF6F6;
+    min-height: 80px;
+    box-sizing: border-box;
     padding: 10px 4rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
     z-index: 1000;
     width: 100%;
-    box-sizing: border-box;
 }
 
 .navbar a{
@@ -163,54 +163,64 @@ nav svg{
     }
 }
 
-.home{
+.home {
     display: flex;
     align-items: center;
-    min-height: 100vh;
-    background: url(fotos-eemertol/INICIO.webp) no-repeat;
+    justify-content: center;
+    min-height: calc(100vh - 80px);
+    min-height: calc(100svh - 80px);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 50px 6%;
+    background-image: url("fotos-eemertol/INICIO.webp");
+    background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position: center center;
 }
 
-.home .conteúdo{
-    padding: 0px 220px;
-    justify-content: center;
+.home .conteúdo {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0;
     text-align: center;
 }
 
-.home .conteúdo h1{
-    font-size: 5rem;
+.home .conteúdo h1 {
+    font-size: clamp(38px, 5vw, 80px);
     color: #FAF6F6;
     font-weight: 700;
-    padding-bottom: 40px;
+    padding-bottom: 30px;
 }
 
-.home .conteúdo span{
-    color:#FFD737;
+.home .conteúdo span {
+    color: #FFD737;
 }
 
-.home .conteúdo h3{
+.home .conteúdo h3 {
     color: #FAF6F6;
-    font-size: 24px;
+    font-size: clamp(17px, 1.5vw, 24px);
     font-weight: 400;
-    padding-bottom: 5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 3rem;
 }
 
 .home .conteúdo .botoes-home {
-    font-size: 20px;
-    color:#FAF6F6;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 60px;
+    flex-wrap: wrap;
+    gap: 50px;
+    font-size: 20px;
+    color: #FAF6F6;
 }
-    
 
-.home .conteúdo a:hover{
+.home .conteúdo a:hover {
     opacity: 60%;
 }
 
-.home .conteúdo .botao-programas{
+.home .conteúdo .botao-programas {
     color: #FAF6F6;
     font-weight: 600;
     background: #24469C;
@@ -219,7 +229,7 @@ nav svg{
     transition: opacity 0.3s ease-in-out;
 }
 
-.home .conteúdo .botao-conversa{
+.home .conteúdo .botao-conversa {
     font-weight: 400;
     background: transparent;
     color: #FAF6F6;
@@ -229,70 +239,74 @@ nav svg{
     transition: opacity 0.3s ease-in-out;
 }
 
-@media (max-width:1240px) {
-    .home{
-        background: url(fotos-eemertol/INICIO.jpg) no-repeat;
-        background-size: cover;
-        background-position: center;
-        position: relative;
-        height: 100vh;
 
+@media (max-width: 1200px) {
+
+    .home {
+        padding: 40px 7%;
+        background-image: url("fotos-eemertol/INICIO.jpg");
+        background-position: center center;
     }
 
-    .home .conteúdo{
-        padding: 0px;;
-    }  
+    .home .conteúdo h1 {
+        font-size: clamp(36px, 6vw, 60px);
+    }
 
-    .home .conteúdo h1{
-        font-size: 60px;
-    }    
-
-    .home .conteúdo h3{
+    .home .conteúdo h3 {
         font-size: 20px;
     }
 
-    .home .conteúdo a{
+    .home .conteúdo a {
         font-size: 18px;
     }
 }
 
-@media (max-width:700px) {
-    .home{
-        padding: 0px;
-        background: url(fotos-eemertol/INICIO.jpg) no-repeat;
-        background-size: cover;
-        background-position: center;
-        position: relative;
-        height: 100vh;
-        width: 100%;
+@media (max-width: 700px) {
 
+    .home {
+        padding: 40px 25px;
+        background-position: center center;
     }
 
-      .home .conteúdo{
-        padding: 4rem;
-    } 
-
-    .home .conteúdo h1{
-        font-size: 40px;
-    }    
-
-    .home .conteúdo h3{
-        font-size: 16px;
+    .home .conteúdo h1 {
+        font-size: clamp(32px, 8vw, 42px);
+        padding-bottom: 25px;
     }
 
-    .home .conteúdo a{
+    .home .conteúdo h3 {
         font-size: 16px;
+        padding-bottom: 35px;
     }
 
     .home .conteúdo .botoes-home {
-    font-size: 20px;
-    color:#FAF6F6;
-    flex-direction: column;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+        flex-direction: column;
+        gap: 20px;
+        font-size: 16px;
+    }
+
+    .home .conteúdo a {
+        font-size: 16px;
+    }
 }
+
+@media (max-height: 650px) {
+
+    .home {
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .home .conteúdo h1 {
+        padding-bottom: 15px;
+    }
+
+    .home .conteúdo h3 {
+        padding-bottom: 20px;
+    }
+
+    .home .conteúdo .botoes-home {
+        gap: 15px;
+    }
 }
 
 .o-que-nos-move{
@@ -562,6 +576,10 @@ nav svg{
     min-width: 550px;
     border-radius: 48px;
     object-fit: cover;
+}
+
+.atuação-card .atuação-foto{
+    object-position: center top;
 }
 
 .atuação-card-texto h3{
@@ -1702,6 +1720,14 @@ nav svg{
     object-fit: cover;
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
+}
+
+.at-card .congressos-conf{
+    object-position: 50% 30%;
+}
+
+.at-card .terceirização{
+    object-position: 50% 10%;
 }
 
 .texto-atuação-card{
